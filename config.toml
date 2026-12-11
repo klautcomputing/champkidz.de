@@ -33,6 +33,7 @@ even_title = "ChampKidz"
 # Paths are resolved with get_url(), so they are relative to base_url.
 even_menu = [
     {url = "weiterbildungen/", name = "Weiterbildungen"},
+    {url = "familienhilfe/", name = "Familienhilfe"},
     {url = "auszeichnungen/", name = "Auszeichnungen"},
     {url = "about/", name = "Über mich"},
 ]
