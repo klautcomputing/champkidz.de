@@ -91,17 +91,16 @@ Kinderbewusstseinstraining in 10 Modulen – Selbstwahrnehmung, Gefühle und Leb
 
 </a>
 
-</div>
+<a href="familienhilfe" class="service-card">
+
+### Ambulante Familienhilfe
+*Kindern den Rücken stärken*
+
+Umgangsbegleitung, Erziehungsbeistand und Sozialpädagogische Familienhilfe im Kreis Offenbach – für Träger der Kinder- und Jugendhilfe
+
+</a>
 
 </div>
-
-<div class="news-section">
-
-**Neu: Ambulante Familienhilfe im Kreis Offenbach**
-
-Für Träger der Kinder- und Jugendhilfe: Umgangsbegleitung, Erziehungsbeistand und Sozialpädagogische Familienhilfe – mit Schwerpunkt auf der Arbeit mit Kindern.
-
-[Mehr zur Familienhilfe](familienhilfe/)
 
 </div>
 

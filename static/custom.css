@@ -565,10 +565,23 @@ article.post .post-content strong {
   justify-items: stretch;
 }
 
-/* Centre a lone card left over on the last row of the 3-column grid */
+/* Centre a short last row of the 3-column grid. The grid runs on 6 tracks
+   with every card spanning 2, so a lone card or a pair can sit centred. */
 @media (min-width: 1025px) {
+  .services-grid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  .services-grid > .service-card {
+    grid-column: span 2;
+  }
+
   .services-grid > .service-card:last-child:nth-child(3n + 1) {
-    grid-column: 2;
+    grid-column: 3 / span 2;
+  }
+
+  .services-grid > .service-card:nth-last-child(2):nth-child(3n + 1) {
+    grid-column: 2 / span 2;
   }
 }
 
