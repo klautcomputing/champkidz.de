@@ -1,11 +1,11 @@
 +++
-title = "Ambulante Familienhilfe im Kreis Offenbach"
-description = "Familienhelferin für Umgangsbegleitung, Erziehungsbeistand und Sozialpädagogische Familienhilfe im Kreis Offenbach – für Träger der Kinder- und Jugendhilfe"
+title = "Ambulante Familienhilfe in Stadt und Kreis Offenbach"
+description = "Familienhelferin für Umgangsbegleitung, Erziehungsbeistand und Sozialpädagogische Familienhilfe in Stadt und Kreis Offenbach – für Träger der Kinder- und Jugendhilfe"
 +++
 
 ### Für Träger der Kinder- und Jugendhilfe
 
-Mit ChampKidz erweitere ich mein pädagogisches Portfolio um die ambulante Unterstützung von Kindern und Familien. Als staatlich anerkannte Erzieherin bin ich als Familienhelferin im gesamten Kreis Offenbach für verschiedene Träger der Kinder- und Jugendhilfe tätig.
+Mit ChampKidz erweitere ich mein pädagogisches Portfolio um die ambulante Unterstützung von Kindern und Familien. Als staatlich anerkannte Erzieherin bin ich als Familienhelferin in Stadt und Kreis Offenbach für verschiedene Träger der Kinder- und Jugendhilfe tätig.
 
 ---
 
@@ -33,7 +33,7 @@ Mein Schwerpunkt liegt auf der direkten Arbeit mit Kindern.
   Beratung und praktische Unterstützung der Erziehungsberechtigten zur Stabilisierung der familiären Strukturen
 
 - **Netzwerkarbeit**  
-  Kooperative Zusammenarbeit mit Jugendämtern, Schulen, Kitas und sozialen Trägern im Kreis Offenbach
+  Kooperative Zusammenarbeit mit Jugendämtern, Schulen, Kitas und sozialen Trägern in Stadt und Kreis Offenbach
 
 Mein Ziel ist es, Ressourcen innerhalb der Familie zu aktivieren und Kindern nachhaltig den Rücken zu stärken, damit sie ihr volles Potenzial entfalten können.
 
@@ -52,7 +52,7 @@ Mein Ziel ist es, Ressourcen innerhalb der Familie zu aktivieren und Kindern nac
 
 **Kontakt & Kooperation**
 
-Sie sind ein Träger der Kinder- und Jugendhilfe im Kreis Offenbach und suchen eine zuverlässige Fachkraft für Ihre Familienhilfen? Ich freue mich auf Ihre Anfrage.
+Sie sind ein Träger der Kinder- und Jugendhilfe in Stadt und Kreis Offenbach und suchen eine zuverlässige Fachkraft für Ihre Familienhilfen? Ich freue mich auf Ihre Anfrage.
 
 📞 [+49 151-72227377](tel:+4915172227377)  
 ✉️ <a href="mailto:%63%68%61%6D%70%6B%69%64%7A%63%6F%61%63%68%40%67%6D%61%69%6C%2E%63%6F%6D" target="_blank" rel="noopener noreferrer">E-Mail</a>
@@ -63,6 +63,6 @@ Sie sind ein Träger der Kinder- und Jugendhilfe im Kreis Offenbach und suchen e
 
 **Hinweis für Familien**
 
-Ambulante Hilfen zur Erziehung werden beim Jugendamt beantragt und über einen Träger vermittelt. Ich kann deshalb keine direkten Anfragen von Familien annehmen. Wenn Sie Unterstützung wünschen, wenden Sie sich bitte an das Jugendamt des Kreises Offenbach.
+Ambulante Hilfen zur Erziehung werden beim Jugendamt beantragt und über einen Träger vermittelt. Ich kann deshalb keine direkten Anfragen von Familien annehmen. Wenn Sie Unterstützung wünschen, wenden Sie sich bitte an das für Sie zuständige Jugendamt der Stadt oder des Kreises Offenbach.
 
 </div>

@@ -13,7 +13,7 @@ Meine Arbeit ist geprägt von dem Ziel, Kinder und Jugendliche in ihrer persönl
 
 Durch die Verbindung von kultureller Bildung, kreativen Methoden und nachhaltigem Denken schaffe ich Lernräume, in denen Kinder ihre Potenziale entdecken und entfalten können.
 
-Darüber hinaus bin ich als Familienhelferin im Kreis Offenbach für Träger der Kinder- und Jugendhilfe tätig – in der Umgangsbegleitung, als Erziehungsbeistand und in der Sozialpädagogischen Familienhilfe. [Mehr zur ambulanten Familienhilfe](@/familienhilfe.md)
+Darüber hinaus bin ich als Familienhelferin in Stadt und Kreis Offenbach für Träger der Kinder- und Jugendhilfe tätig – in der Umgangsbegleitung, als Erziehungsbeistand und in der Sozialpädagogischen Familienhilfe. [Mehr zur ambulanten Familienhilfe](@/familienhilfe.md)
 
 ---
 
